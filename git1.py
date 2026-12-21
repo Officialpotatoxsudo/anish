@@ -1,3 +1,1 @@
-x = int(input("enter a number: "))
-y = int(input("enter another number: "))
-print("The sum of", x, "and", y, "is", x + y)
+print(int(input("Enter a number: ")) + int(input("Enter another number: ")))
